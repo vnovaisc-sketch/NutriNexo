@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f5">
+  <meta name="description" content="Como o protótipo NutriNexo trata as informações digitadas e o que a hospedagem GitHub pode registrar.">
+  <title>Privacidade — NutriNexo</title>
+  <style>
+    :root{color-scheme:light;--ink:#18352f;--green:#1f705c;--muted:#5f7369;--line:#dfe8e1;--paper:#f6f8f5;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:820px;margin:0 auto;padding:32px 20px 56px}header{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:28px}
+    .brand{font-weight:800;color:var(--green);text-decoration:none;font-size:18px}.home{color:var(--green);font-weight:700;text-underline-offset:3px}
+    .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--green);font-weight:700}h1{font-size:clamp(30px,6vw,42px);line-height:1.15;letter-spacing:-.03em;margin:8px 0 10px}header p{color:var(--muted);margin:0}
+    section{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:14px 0}h2{font-size:20px;margin:0 0 9px}p{margin:8px 0}ul{padding-left:22px;margin:8px 0}li+li{margin-top:7px}.notice{border-left:4px solid #d39a3b;background:#fff8e9;padding:13px 15px;border-radius:8px;color:#5f4a27}
+    footer{font-size:12px;color:var(--muted);margin-top:24px}a:focus-visible{outline:3px solid #16825f;outline-offset:3px;border-radius:3px}
+    @media(max-width:520px){main{padding:22px 14px 40px}header{align-items:flex-start;flex-direction:column}section{padding:17px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./index.html">NutriNexo</a>
+      <a class="home" href="./index.html">Voltar ao protótipo</a>
+    </header>
+    <p class="eyebrow">Informações de privacidade</p>
+    <h1>O que acontece com o que você digita</h1>
+    <p>O NutriNexo é um protótipo acadêmico estático. Esta página descreve o funcionamento do código do projeto nesta versão e distingue esse funcionamento dos registros técnicos que podem ser feitos pela hospedagem.</p>
+
+    <section>
+      <h2>O que roda no seu navegador</h2>
+      <p>Calculadoras, escores, busca, organização de exames e a demonstração da TutorIA são executados nesta página, no navegador que você está usando. A TutorIA desta versão responde com textos predefinidos; não é um serviço de inteligência artificial conectado.</p>
+      <p>O projeto não envia os valores digitados, resultados, texto de laudo ou mensagens para um servidor próprio. Também não usa cookies, armazenamento local ou armazenamento de sessão para guardar esses conteúdos, nem inclui telemetria ou rastreadores no código revisado.</p>
+      <p>Os dados ficam na página enquanto ela está aberta e podem ser perdidos ao atualizar ou fechar a aba. Não use este protótipo para guardar registros.</p>
+    </section>
+
+    <section>
+      <h2>O que o projeto não coleta</h2>
+      <p>O código desta versão não pede cadastro e não coleta intencionalmente nome, e-mail, número de prontuário, dados de saúde ou o conteúdo inserido nos campos. O formulário de sugestões não envia mensagens: o botão apenas prepara uma cópia no navegador.</p>
+      <p>Se você usar “Copiar”, o navegador coloca o texto escolhido na área de transferência. Se imprimir ou salvar em PDF, o conteúdo segue o destino que você selecionar no navegador ou no dispositivo. Essas ações são iniciadas por você e podem envolver outros aplicativos ou serviços fora do NutriNexo.</p>
+    </section>
+
+    <section>
+      <h2>O que a hospedagem GitHub pode registrar</h2>
+      <p>Para entregar as páginas, o GitHub recebe solicitações técnicas do navegador. Como parte da hospedagem, o GitHub pode registrar informações como endereço IP, data e hora, página ou arquivo solicitado e dados técnicos do navegador/dispositivo. Esses registros são da hospedagem, não do protótipo, e o projeto não controla como o GitHub os conserva ou utiliza.</p>
+      <p>Os valores digitados nos formulários não são incluídos pelo código do NutriNexo nas solicitações de carregamento da página. Ao abrir um link externo de diretriz, você passa a acessar o site correspondente, sujeito às práticas de privacidade desse terceiro.</p>
+    </section>
+
+    <section>
+      <h2>Cuidados com informações de saúde</h2>
+      <p>Não digite dados que identifiquem uma pessoa nem laudos que contenham identificadores. Se precisar testar fluxos, use exemplos fictícios e confira que não permitem reconhecer alguém. “Anonimizado” só é adequado quando a pessoa não pode ser identificada direta ou indiretamente.</p>
+      <div class="notice"><strong>Importante:</strong> o NutriNexo é um protótipo acadêmico. Esta explicação descreve o comportamento técnico observado e não é uma declaração de conformidade jurídica ou uma orientação para uso com dados reais de pacientes.</div>
+    </section>
+
+    <footer>Versão do aviso: 18 de dezembro de 2026. Se a página ou a forma de hospedagem mudar, este aviso deve ser revisto.</footer>
+  </main>
+</body>
+</html>
