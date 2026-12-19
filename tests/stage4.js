@@ -44,6 +44,10 @@ async function run() {
       document.addEventListener('securitypolicyviolation', event => window.__cspViolations.push(event.violatedDirective));
     });
     await openApp(page, baseURL);
+    const loadedEarly = await page.evaluate(() => performance.getEntriesByType('resource').some(resource => resource.name.endsWith('/data/evidencias.json')));
+    assert.equal(loadedEarly, false, 'a biblioteca deve ficar adiada até ser solicitada');
+    await page.evaluate(() => { location.hash = '#protocolos'; });
+    await page.waitForFunction(() => window.__NUTRINEXO_LIBRARY_READY__ === true, { timeout: 20000 });
     const state = await page.evaluate(() => ({
       cards: document.querySelectorAll('#evidenceList .evidence-sheet').length,
       areas: document.querySelectorAll('#evidenceList .evidence-area').length,
@@ -70,7 +74,7 @@ async function run() {
     assert.deepEqual(await privacy.evaluate(() => window.__cspViolations), []);
     assert.deepEqual(privacyExternal, []);
     await privacy.close(); await page.close();
-    console.log('OK: CSP e sem código inline, 40 fichas/17 áreas, fontes locais, ausência de telemetria e de requisições externas.');
+    console.log('OK: CSP e sem código inline, biblioteca sob demanda (40 fichas/17 áreas), fontes locais, ausência de telemetria e de requisições externas.');
   } finally {
     await browser.close();
     await new Promise(resolveServer => server.close(resolveServer));

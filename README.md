@@ -66,3 +66,10 @@ Esta etapa somente prepara os recursos; **não envia alterações ao GitHub, nã
 ## Escopo clínico
 
 Nesta etapa, os cálculos, escores, fórmulas, pontos de corte, textos clínicos e regras do parser foram mantidos. A refatoração organiza a estrutura dos arquivos e os dados, mas não é uma validação clínica, regulatória ou de conformidade com licenças de instrumentos.
+
+## Etapa 6 — acessibilidade e qualidade
+
+- A biblioteca de Protocolos foi ajustada para não provocar rolagem horizontal em celular; o tamanho reservado para seu conteúdo adiado é vertical, não uma largura mínima.
+- Contrastes de rótulos, textos auxiliares, avisos e etiquetas foram ajustados. A regressão das 25 ferramentas e do parser manteve todas as saídas da linha de base.
+- axe encontrou zero violações WCAG 2.2 AA e best-practice nas sete seções e nas páginas Privacidade/404, em larguras de 375 px e 1440 px. Os testes de teclado e busca passaram.
+- **Lighthouse mobile ainda pendente:** o navegador usado para a medição não iniciou com a conexão de depuração necessária. A meta ≥90 em desempenho, acessibilidade, boas práticas e SEO não está verificada; notas mencionadas anteriormente não foram reproduzidas. Consulte [`docs/relatorio-etapa-6.md`](docs/relatorio-etapa-6.md).

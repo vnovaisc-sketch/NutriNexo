@@ -1,5 +1,5 @@
 /* Atualize o número da versão quando alterar os recursos pré-armazenados. */
-const CACHE_NAME = 'nutrinexo-static-v1.0.0';
+const CACHE_NAME = 'nutrinexo-static-v1.0.2';
 const STATIC_FILES = [
   './',
   './index.html',
@@ -13,7 +13,6 @@ const STATIC_FILES = [
   './css/style.css',
   './css/fonts/manrope-latin-wght-normal.woff2',
   './css/fonts/dm-sans-latin-wght-normal.woff2',
-  './data/evidencias.json',
   './js/app.js',
   './js/comuns.js',
   './js/roteador.js',

@@ -9,7 +9,7 @@ import {initAcidoBase} from './acido-base.js';
 
 const common=createCommon();
 const router=initRouter();
-await initBiblioteca();
+initBiblioteca();
 initCalculadoras(common);
 initExames(common);
 initTriagens(common);
