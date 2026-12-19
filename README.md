@@ -61,7 +61,7 @@ A descrição da seção ativa é atualizada no navegador junto com o hash e o t
 
 O canonical, os metadados Open Graph/Twitter e as entradas de `sitemap.xml` usam URLs absolutas, pois buscadores e redes sociais precisam saber o endereço público final; os caminhos locais do site permanecem relativos. `robots.txt` aponta para o sitemap. Se o usuário ou o nome do repositório mudar, atualize todas essas URLs antes da publicação.
 
-Esta etapa somente prepara os recursos; **não envia alterações ao GitHub, não habilita Pages e não publica em produção**. A escolha do fluxo de deploy e as instruções de proteção de branch pertencem à Etapa 7, ainda pendente de confirmação explícita antes da publicação.
+A Etapa 7 escolhe a publicação clássica do GitHub Pages a partir da raiz da branch `main`, com `.nojekyll`, CI em GitHub Actions e orientação de proteção da branch principal. O projeto local ainda não foi sincronizado com o repositório remoto; portanto Pages permanece desativado e o site não está publicado. Consulte [`docs/implantacao-github-pages.md`](docs/implantacao-github-pages.md) para a configuração e a ressalva Lighthouse.
 
 ## Escopo clínico
 
@@ -72,4 +72,4 @@ Nesta etapa, os cálculos, escores, fórmulas, pontos de corte, textos clínicos
 - A biblioteca de Protocolos foi ajustada para não provocar rolagem horizontal em celular; o tamanho reservado para seu conteúdo adiado é vertical, não uma largura mínima.
 - Contrastes de rótulos, textos auxiliares, avisos e etiquetas foram ajustados. A regressão das 25 ferramentas e do parser manteve todas as saídas da linha de base.
 - axe encontrou zero violações WCAG 2.2 AA e best-practice nas sete seções e nas páginas Privacidade/404, em larguras de 375 px e 1440 px. Os testes de teclado e busca passaram.
-- **Lighthouse mobile ainda pendente:** o navegador usado para a medição não iniciou com a conexão de depuração necessária. A meta ≥90 em desempenho, acessibilidade, boas práticas e SEO não está verificada; notas mencionadas anteriormente não foram reproduzidas. Consulte [`docs/relatorio-etapa-6.md`](docs/relatorio-etapa-6.md).
+- **Lighthouse mobile pendente, com autorização para prosseguir à Etapa 7:** as notas de desempenho 75 (Início) e 81 (Protocolos) mencionadas anteriormente não foram reproduzidas nesta sessão e não são tratadas como resultados validados. A meta ≥90 nas quatro categorias permanece não confirmada. Consulte [`docs/relatorio-etapa-6.md`](docs/relatorio-etapa-6.md).
