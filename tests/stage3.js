@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const puppeteer = require('puppeteer');
-const { pathToFileURL } = require('node:url');
-const { resolve } = require('node:path');
+const { resolve, dirname } = require('node:path');
+const { startServer, openApp } = require('./server.js');
 const pause = ms => new Promise(done => setTimeout(done, ms));
 
 const routes = [
@@ -37,20 +37,22 @@ async function expectRoute(page, name, title) {
 }
 
 async function run() {
-  const source = resolve(process.argv[2] || 'index.html');
+  const sourceArg = resolve(process.argv[2] || '.');
+  const root = sourceArg.endsWith('.html') ? dirname(sourceArg) : sourceArg;
+  const { server, baseURL } = await startServer(root);
   const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] });
   try {
     for (const [name, title] of routes) {
       const page = await browser.newPage();
       page.on('pageerror', error => { throw error; });
-      await page.goto(pathToFileURL(source).href + `#${name}`);
+      await openApp(page, baseURL, `#${name}`);
       await expectRoute(page, name, title);
       await page.close();
     }
 
     const page = await browser.newPage();
     page.on('pageerror', error => { throw error; });
-    await page.goto(pathToFileURL(source).href);
+    await openApp(page, baseURL);
     await expectRoute(page, 'inicio', routes[0][1]);
     await page.click('.top-nav [data-page="calculadoras"]');
     await expectRoute(page, 'calculadoras', routes[1][1]);
@@ -65,7 +67,7 @@ async function run() {
     await expectRoute(page, 'triagens', routes[2][1]);
 
     // Hashes internos que não são seções não devem forçar outra rota.
-    await page.goto(pathToFileURL(source).href + '#protocolos');
+    await openApp(page, baseURL, '#protocolos');
     await expectRoute(page, 'protocolos', routes[6][1]);
     await page.evaluate(() => { location.hash = '#evidence-area-diabetes'; });
     await page.waitForFunction(() => location.hash === '#evidence-area-diabetes');
@@ -78,6 +80,7 @@ async function run() {
     console.log('OK: sete links diretos, títulos, foco, seção ativa, histórico voltar/avançar e âncoras internas preservadas.');
   } finally {
     await browser.close();
+    await new Promise(resolveServer => server.close(resolveServer));
   }
 }
 

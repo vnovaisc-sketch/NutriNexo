@@ -1,0 +1,60 @@
+# NutriNexo — protótipo acadêmico
+
+Protótipo estático de apoio acadêmico à nutrição clínica de adultos hospitalizados. Não é prontuário, não é serviço conectado e não deve receber dados que identifiquem pacientes.
+
+## Executar localmente
+
+Os módulos JavaScript e a biblioteca em JSON precisam ser carregados por HTTP; abrir `index.html` diretamente como `file://` não funciona corretamente. Com Python 3 instalado, execute na pasta do projeto:
+
+```bash
+python3 -m http.server 8000
+```
+
+Depois, abra `http://localhost:8000`. A página de privacidade fica em `http://localhost:8000/privacidade.html`.
+
+## Testes automatizados
+
+Com Node.js e npm instalados:
+
+```bash
+npm install
+npm test
+```
+
+Os testes usam Puppeteer para abrir o protótipo em um navegador automatizado. Eles comparam as 25 calculadoras/escores e o parser de exames com as saídas capturadas antes da refatoração, verificam as correções das etapas 2 e 3 e conferem CSP, arquivos locais, biblioteca e fontes. Os dados de teste são sintéticos; não há laudos reais neste repositório.
+
+## Organização do projeto
+
+- `index.html` — estrutura das telas e conteúdo do protótipo.
+- `privacidade.html` — explicação simples sobre dados e hospedagem.
+- `css/style.css` — estilos do site, estilos de impressão e fontes locais.
+- `css/fonts/` — arquivos WOFF2 de Manrope e DM Sans, sem dependência de CDN.
+- `js/app.js` — inicializa os módulos.
+- `js/calculadoras.js`, `js/triagens.js`, `js/exames.js` e `js/acido-base.js` — funcionalidades agrupadas por área.
+- `js/biblioteca.js`, `js/busca.js`, `js/roteador.js` e `js/comuns.js` — biblioteca, pesquisa, navegação e funções compartilhadas.
+- `data/evidencias.json` — fichas da biblioteca, cada uma com uma área explícita para organização e pesquisa.
+- `tests/` — casos sintéticos e testes de regressão, navegação e segurança.
+
+## Privacidade e segurança
+
+Os cálculos e os textos digitados são processados no navegador. O código do protótipo não grava campos clínicos em armazenamento local, armazenamento de sessão ou cookies, não registra esses conteúdos em logs e não envia dados digitados a um servidor próprio. A biblioteca JSON contém apenas conteúdo estático do projeto. Recursos da página — estilos, módulos, dados e fontes — são carregados do próprio site; não há telemetria ou rastreamento no código revisado.
+
+A política CSP é declarada em `<meta http-equiv="Content-Security-Policy">`. Ela limita scripts, estilos, fontes e conexões à própria origem e bloqueia objetos embutidos. Como a política é aplicada por uma meta tag, **`frame-ancestors`, `report-uri` e `sandbox` não têm efeito nesse formato**; a política também não fornece proteção contra clickjacking. GitHub Pages é uma hospedagem estática e não permite configurar cabeçalhos HTTP personalizados neste projeto. O GitHub pode registrar dados técnicos de hospedagem, como endereço IP e páginas/arquivos solicitados; consulte a página de Privacidade do protótipo e as políticas do GitHub.
+
+Não insira nomes, números de prontuário, datas identificáveis, laudos ou qualquer informação de saúde real. Use somente exemplos fictícios e descaracterizados.
+
+## Biblioteca de diretrizes
+
+As fichas e suas áreas explícitas são publicadas em `data/evidencias.json`. A página agrupa e pesquisa os itens a partir desses campos, sem classificar áreas por expressões regulares durante a execução. As fichas continuam sendo sínteses acadêmicas: consulte a fonte original e valide conteúdo, licença, população, versão e aplicabilidade antes de usar.
+
+## Fontes tipográficas
+
+Manrope e DM Sans são fornecidas localmente em WOFF2 para evitar carregamento de fontes de terceiros. Ambas são distribuídas sob a licença SIL Open Font License 1.1; os arquivos incluídos são subconjuntos latinos variáveis, com fallbacks definidos no CSS.
+
+## Publicação
+
+O site foi preparado para hospedagem estática e caminhos relativos, inclusive em uma subpasta de projeto. **Esta etapa não publica nem implanta o site.** O fluxo de publicação no GitHub Pages, domínio, sitemap, manifest e service worker pertence às etapas posteriores e depende das confirmações solicitadas antes de publicação.
+
+## Escopo clínico
+
+Nesta etapa, os cálculos, escores, fórmulas, pontos de corte, textos clínicos e regras do parser foram mantidos. A refatoração organiza a estrutura dos arquivos e os dados, mas não é uma validação clínica, regulatória ou de conformidade com licenças de instrumentos.

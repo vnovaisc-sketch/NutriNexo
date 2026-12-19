@@ -1,6 +1,6 @@
 const puppeteer = require('puppeteer');
-const { pathToFileURL } = require('node:url');
-const { resolve } = require('node:path');
+const { resolve, dirname, join } = require('node:path');
+const { startServer, openApp } = require('./server.js');
 const pause = ms => new Promise(done => setTimeout(done, ms));
 
 const resultIds = {
@@ -98,11 +98,10 @@ async function applyValues(page, values) {
   }
 }
 
-async function runCase(browser, source, id, values) {
+async function runCase(browser, baseURL, id, values) {
   const page = await browser.newPage();
   page.on('pageerror', error => { throw error; });
-  await page.goto(pathToFileURL(source).href);
-  await pause(80);
+  await openApp(page, baseURL);
   await applyValues(page, values);
   await page.$eval(`#${id}`, el => el.click());
   await pause(60);
@@ -114,10 +113,10 @@ async function runCase(browser, source, id, values) {
   return output;
 }
 
-async function runParser(browser, source) {
+async function runParser(browser, baseURL) {
   const page = await browser.newPage();
   page.on('pageerror', error => { throw error; });
-  await page.goto(pathToFileURL(source).href);
+  await openApp(page, baseURL);
   await page.$eval('#labPaste', (el, text) => { el.value = text; }, parserFixture);
   await page.$eval('#parseLabs', el => el.click());
   await pause(60);
@@ -132,13 +131,15 @@ async function runParser(browser, source) {
 
 async function run() {
   const mode = process.argv[2] || 'test';
-  const source = resolve(process.argv[3] || 'outputs/nutrinexo/index.html');
-  const baselinePath = resolve(process.argv[4] || 'internal/nutrinexo-review/baseline.json');
+  const sourceArg = resolve(process.argv[3] || 'outputs/nutrinexo-etapa-4');
+  const root = sourceArg.endsWith('.html') ? dirname(sourceArg) : sourceArg;
+  const baselinePath = resolve(process.argv[4] || join(root, 'tests/baseline.json'));
+  const { server, baseURL } = await startServer(root);
   const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] });
   try {
     const actual = { calculators: {}, parser: null };
-    for (const [id, values] of cases) { console.log(`Testando ${id}`); actual.calculators[id] = await runCase(browser, source, id, values); }
-    actual.parser = await runParser(browser, source);
+    for (const [id, values] of cases) { console.log(`Testando ${id}`); actual.calculators[id] = await runCase(browser, baseURL, id, values); }
+    actual.parser = await runParser(browser, baseURL);
     if (mode === 'capture') {
       require('node:fs').writeFileSync(baselinePath, JSON.stringify(actual, null, 2) + '\n');
       console.log(`Baseline capturado: ${Object.keys(actual.calculators).length} ferramentas + parser (${actual.parser.rowCount} linhas).`);
@@ -154,6 +155,7 @@ async function run() {
     console.log(`OK: ${Object.keys(expected.calculators).length} ferramentas e parser; saídas iguais à linha de base.`);
   } finally {
     await browser.close();
+    await new Promise(resolveServer => server.close(resolveServer));
   }
 }
 

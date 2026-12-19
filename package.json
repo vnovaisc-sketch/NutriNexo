@@ -1,0 +1,11 @@
+{
+  "name": "nutrinexo-prototipo-academico",
+  "private": true,
+  "description": "Testes locais do protótipo estático NutriNexo",
+  "scripts": {
+    "test": "node tests/regression.js test . tests/baseline.json && node tests/stage2.js . && node tests/stage3.js . && node tests/stage4.js ."
+  },
+  "devDependencies": {
+    "puppeteer": "^25.19.0"
+  }
+}

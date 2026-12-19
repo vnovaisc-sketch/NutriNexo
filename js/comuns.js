@@ -1,0 +1,6 @@
+export function createCommon(){
+let timer;function toast(msg){let el=document.getElementById('toast');if(!el)return;el.textContent=msg;el.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>el.classList.remove('show'),2800)}
+function num(id){return Number(document.getElementById(id)?.value||0)}function show(id){document.getElementById(id)?.classList.add('show')}
+function clearResult(id){const e=document.getElementById(id);if(e){e.replaceChildren();e.classList.remove('show')}}function result(id,html){const e=document.getElementById(id);e.innerHTML=html;e.setAttribute('role','status');e.setAttribute('aria-live','polite');e.classList.add('show')}function val(id){if(id==='nrs1')return document.querySelector('input[name="nrs1"]:checked')?.value||'';return document.getElementById(id).value}function nval(id){return Number(val(id))}function filled(ids){return ids.every(id=>val(id)!=='')}function validPositive(ids){return ids.every(id=>Number.isFinite(nval(id))&&nval(id)>0)}function escapeHTML(text){return String(text).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
+return {toast,num,show,clearResult,result,val,nval,filled,validPositive,escapeHTML};
+}

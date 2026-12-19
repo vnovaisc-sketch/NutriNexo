@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const puppeteer = require('puppeteer');
-const { pathToFileURL } = require('node:url');
-const { resolve } = require('node:path');
+const { resolve, dirname } = require('node:path');
+const { startServer, openApp } = require('./server.js');
 
 async function setValue(page, id, value) {
   await page.$eval(`#${id}`, (el, next) => {
@@ -12,12 +12,14 @@ async function setValue(page, id, value) {
 }
 
 async function run() {
-  const source = resolve(process.argv[2] || 'index.html');
+  const sourceArg = resolve(process.argv[2] || '.');
+  const root = sourceArg.endsWith('.html') ? dirname(sourceArg) : sourceArg;
+  const { server, baseURL } = await startServer(root);
   const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] });
   const page = await browser.newPage();
   page.on('pageerror', error => { throw error; });
   try {
-    await page.goto(pathToFileURL(source).href);
+    await openApp(page, baseURL);
     await page.click('.top-nav [data-page="calculadoras"]');
 
     // A hidratação vazia não bloqueia energia/proteína e é mostrada como não calculada.
@@ -67,6 +69,7 @@ async function run() {
     console.log('OK: fator hídrico opcional, busca de cartões div, impressão sem document.write e links de navegação.');
   } finally {
     await browser.close();
+    await new Promise(resolveServer => server.close(resolveServer));
   }
 }
 
