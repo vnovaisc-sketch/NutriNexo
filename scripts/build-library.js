@@ -14,6 +14,12 @@ function escapeHtml(value) {
 }
 
 function renderLibrary(data) {
+  const areaById = new Map(data.areas.map(area => [area.id, area]));
+  const statusClassByValue = {
+    'Pendente de conferência': 'pending',
+    'Extração parcial': 'partial',
+    'Síntese acadêmica · validar clinicamente': 'review',
+  };
   const grouped = new Map();
   for (const item of data.items) {
     if (!grouped.has(item.area)) grouped.set(item.area, []);
@@ -38,7 +44,9 @@ function renderLibrary(data) {
       const summary = item.summary
         ? `<div class="evidence-brief"><strong>Em síntese</strong><div>${escapeHtml(item.summary)}</div></div>`
         : '';
-      return `<details class="card evidence-sheet evidence-card" data-evidence="${escapeHtml(item.evidence)}"><summary><div class="evidence-summary-copy"><span class="tag">${item.tag_html}</span><h3>${item.title_html}</h3><div class="evidence-meta"><span>${escapeHtml(item.area_label)}</span><span class="evidence-state ${escapeHtml(item.status_class)}">${escapeHtml(item.status_label)}</span></div></div></summary><div class="evidence-body">${summary}<div class="evidence-sections">${blocks}</div></div></details>`;
+      const itemArea = areaById.get(item.area);
+      const statusClass = statusClassByValue[item.status];
+      return `<details class="card evidence-sheet evidence-card" data-evidence="${escapeHtml(item.evidence)}"><summary><div class="evidence-summary-copy"><span class="tag">${item.tag_html}</span><h3>${item.title_html}</h3><div class="evidence-meta"><span>${escapeHtml(itemArea.label)}</span><span class="evidence-state ${statusClass}">${escapeHtml(item.status)}</span></div></div></summary><div class="evidence-body">${summary}<div class="evidence-sections">${blocks}</div></div></details>`;
     }).join('');
     sections.push(`<section class="evidence-area" id="${sectionId}"><h3 class="evidence-area-title" id="evidence-heading-${escapeHtml(area.id)}" tabindex="-1">${areaLabel}<span class="area-count">${items.length} referência${items.length === 1 ? '' : 's'}</span></h3><div class="evidence-area-list">${cards}</div></section>`);
   }
@@ -52,8 +60,10 @@ if (start < 0 || end < 0 || end < start || html.indexOf(startMarker, start + sta
   throw new Error('Não encontrei exatamente uma área marcada para gerar a biblioteca.');
 }
 const data = JSON.parse(fs.readFileSync(source, 'utf8'));
-if (data.items.length !== 40 || data.items.some(item => !item.area || !item.area_label)) {
-  throw new Error('A biblioteca não contém as 40 fichas esperadas ou há ficha sem área declarada.');
+const areaIds = new Set(data.areas.map(area => area.id));
+const allowedStatuses = new Set(['Pendente de conferência', 'Extração parcial', 'Síntese acadêmica · validar clinicamente']);
+if (data.items.length !== 40 || data.items.some(item => !item.area || !areaIds.has(item.area) || !allowedStatuses.has(item.status))) {
+  throw new Error('A biblioteca não contém as 40 fichas esperadas ou há ficha com área/status ausente ou inválido.');
 }
 const replacement = `${startMarker}\n${renderLibrary(data)}\n${endMarker}`;
 const updated = html.slice(0, start) + replacement + html.slice(end + endMarker.length);

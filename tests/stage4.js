@@ -23,7 +23,7 @@ async function run() {
   }
   const evidence = JSON.parse(fs.readFileSync(path.join(root, 'data/evidencias.json'), 'utf8'));
   assert.equal(evidence.items.length, 40, 'quantidade de fichas da biblioteca mudou');
-  assert(evidence.items.every(item => item.area && item.area_label), 'ficha sem área declarada');
+  assert(evidence.items.every(item => item.area && item.status), 'ficha sem área/status explícitos');
   const libraryCode = fs.readFileSync(path.join(root, 'js/biblioteca.js'), 'utf8');
   assert.doesNotMatch(libraryCode, /classifyEvidence|RegExp|\.test\(/, 'classificação por regex ainda está no navegador');
   const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8');

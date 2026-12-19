@@ -73,12 +73,10 @@
     {
       "id": 1,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Extração parcial",
       "tag_html": "SBD · terapia nutricional",
       "title_html": "Pré-diabetes e diabetes tipo 2",
       "evidence": "SBD diabetes pre diabetes tipo 2 terapia nutricional carboidrato fibras peso",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "Em pré-diabetes com sobrepeso ou obesidade, considerar restrição energética associada à atividade física. Dar atenção à ingestão de fibras e à redução de bebidas açucaradas; em DM2 com sobrepeso/obesidade, a diretriz destaca perda de pelo menos 5% do peso inicial. Individualizar a estratégia e acompanhar evolução clínica.",
       "recommendations_html": [
         "<p>Entre os pontos conferidos: fibras de 25–30 g/dia no pré-diabetes (I, B); reduzir bebidas açucaradas (I, B); e, em DM2 com sobrepeso/obesidade, perda de pelo menos 5% do peso inicial (I, A). No pré-diabetes com sobrepeso/obesidade, restrição calórica associada à atividade física (I, A).</p>"
@@ -94,12 +92,10 @@
     {
       "id": 2,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Extração parcial",
       "tag_html": "SBD · terapia nutricional",
       "title_html": "Diabetes tipo 1",
       "evidence": "SBD diabetes tipo 1 carboidratos terapia nutricional",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "Individualizar a quantidade de carboidratos sem impor percentual calórico fixo. Restrição de carboidratos, se considerada, exige cautela e horizonte de curto prazo, pois a evidência de eficácia e segurança em longo prazo é insuficiente.",
       "recommendations_html": [
         "<p>Individualizar a quantidade de carboidratos; o capítulo não define proporção calórica ideal (I, C). Restrição de carboidratos pode ser considerada com cautela no curto prazo (IIb, C), diante da insuficiência de evidência de eficácia e segurança em longo prazo.</p>"
@@ -115,12 +111,10 @@
     {
       "id": 3,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "SBD · diabetes e doença renal",
       "title_html": "Hiperglicemia na doença renal do diabetes em diálise",
       "evidence": "SBD diabetes renal DRD hemodiálise diálise proteína energia",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Em pessoas com diabetes em hemodiálise, usar as faixas descritas pelo capítulo como referência para avaliação profissional: proteína 1,0–1,2 g/kg/dia (I, C) e energia 30–40 kcal/kg/dia como orientação dietética baseada em opinião de especialistas. Não transportar esses valores para diálise peritoneal ou doença renal sem diálise.",
       "recommendations_html": [
         "<p>Para pessoas com diabetes em hemodiálise: proteína de 1,0–1,2 g/kg de peso corporal/dia (I, C); 30–40 kcal/kg de peso corporal aparece como orientação dietética no texto.</p>"
@@ -136,12 +130,10 @@
     {
       "id": 4,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Extração parcial",
       "tag_html": "SBD · segurança e reconhecimento",
       "title_html": "Transtornos alimentares na pessoa com diabetes",
       "evidence": "SBD diabetes transtornos alimentares insulina cetoacidose hipoglicemia",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "Na avaliação nutricional, valorizar sinais de alerta — omissão ou redução de insulina, cetoacidose/hipoglicemia recorrentes e compulsão alimentar — e favorecer avaliação e encaminhamento profissional oportunos. Não usar como diagnóstico automatizado nem como fonte de metas dietéticas.",
       "recommendations_html": [
         "<p>Referência para reconhecimento de sinais que justificam avaliação profissional, como omissão/redução de insulina, episódios recorrentes de cetoacidose ou hipoglicemia e compulsão alimentar.</p>"
@@ -157,12 +149,10 @@
     {
       "id": 5,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "SBD · contexto assistencial",
       "title_html": "Tratamento do DM1 no SUS",
       "evidence": "SBD diabetes tipo 1 SUS PCDT tratamento acompanhamento",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Usar este capítulo para compreender o percurso assistencial no SUS — PCDT, tratamento, monitoramento, acompanhamento e acesso — e não para definir metas nutricionais numéricas próprias.",
       "recommendations_html": [
         "<p>Contextualiza PCDT, tratamento, monitoramento, acompanhamento e acesso no SUS.</p>"
@@ -178,12 +168,10 @@
     {
       "id": 6,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Extração parcial",
       "tag_html": "SBD · manejo clínico",
       "title_html": "Manejo do diabetes tipo 2",
       "evidence": "SBD diabetes tipo 2 manejo adiposidade estilo de vida",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "Integrar intervenção nutricional ao cuidado do DM2 com foco em adiposidade, alimentação saudável e mudanças de estilo de vida. Construir objetivos individualizados; o resumo conferido não sustenta uma meta calórica universal.",
       "recommendations_html": [
         "<p>Intervenção nutricional voltada ao controle da adiposidade, alimentação saudável e outras mudanças de estilo de vida (I, B), conforme o resumo de recomendações consultado.</p>"
@@ -199,12 +187,10 @@
     {
       "id": 7,
       "area": "renal",
-      "area_label": "Doença renal",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · doença renal hospitalar · 2024",
       "title_html": "Nutrição clínica na doença renal aguda ou crônica hospitalizada",
       "evidence": "ESPEN doença renal DRC LRA aguda crônica hospitalizados diálise TRS energia proteína",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Na internação, preferir calorimetria indireta para estimar energia quando disponível e interpretar 20–30 kcal/kg/dia apenas como referência inicial. Definir a estratégia proteica conforme doença aguda/crítica e modalidade de TRS; preferir peso pré-hospitalização/habitual, não prescrever proteína pelo peso atual e não restringir proteína em paciente crítico para postergar TRS.",
       "recommendations_html": [
         "<p>Energia: calorimetria indireta quando disponível; 20–30 kcal/kg/dia é citado como referência geral inicial, não alvo universal. Proteína varia por cenário: DRC sem doença aguda/crítica 0,6–0,8; LRA sem doença aguda/crítica 0,8–1,0; doença aguda/crítica sem TRS iniciar em 1,0 e progredir até 1,3; TRS intermitente em paciente crítico 1,3–1,5; TRS contínua/prolongada em paciente crítico 1,5–1,7 g/kg/dia.</p>"
@@ -219,12 +205,10 @@
     {
       "id": 8,
       "area": "aging",
-      "area_label": "Envelhecimento",
+      "status": "Extração parcial",
       "tag_html": "BRASPEN · envelhecimento · 2019",
       "title_html": "Terapia nutricional no envelhecimento",
       "evidence": "BRASPEN envelhecimento idosos energia proteína envelhecimento 2019",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Interpretar as faixas de energia e proteína com a população, atividade e estado clínico do idoso em vista. Preservar a faixa geral de proteína e os exemplos clínicos específicos sem combiná-los como se fossem uma única meta.",
       "recommendations_html": [
         "<p><strong>Energia:</strong> 30–35 kcal/kg de peso corporal/dia (evidência moderada), com ajuste individual segundo estado nutricional, atividade física e demanda metabólica da doença.</p>",
@@ -240,12 +224,10 @@
     {
       "id": 9,
       "area": "diabetes",
-      "area_label": "Diabetes",
+      "status": "Extração parcial",
       "tag_html": "BRASPEN · diabetes · 2020",
       "title_html": "Diretriz BRASPEN de terapia nutricional no diabetes mellitus",
       "evidence": "BRASPEN diabetes mellitus terapia nutricional energia proteína carboidrato glicemia terapia enteral parenteral hospitalizados",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "Usar o cenário clínico e a fase da terapia nutricional, não apenas o diagnóstico de diabetes, para selecionar a recomendação. A fonte traz referências distintas para cuidado não crítico, paciente crítico e comorbidades; manter unidades, método de estimativa e tipo de peso associados a cada linha.",
       "recommendations_html": [
         "<p><strong>DM eutrófico não crítico:</strong> a diretriz recomenda individualizar a meta calórica e proteica; como referência para esse subgrupo, 25–35 kcal/kg e 1,0–1,5 g proteína/kg (evidência moderada). Calorimetria indireta é apontada como método padrão-ouro para gasto energético quando disponível (evidência alta).</p>",
@@ -261,12 +243,10 @@
     {
       "id": 10,
       "area": "oncology",
-      "area_label": "Oncologia",
+      "status": "Extração parcial",
       "tag_html": "ASPEN · oncologia · diretriz clínica · 2026",
       "title_html": "Nutrição em adultos com câncer de cabeça e pescoço",
       "evidence": "ASPEN câncer cabeça pescoço oncologia radioterapia quimioterapia enteral adultos proteína energia rastreio 2026",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "rastrear e reavaliar desnutrição ao longo do cuidado; integrar nutricionista e fonoaudiólogo; considerar suporte enteral diante de ingestão comprometida e respeitar recomendações perioperatórias. Conferir força individual de cada recomendação no artigo integral antes de aplicar.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Kiss N et al. “Guidelines for Nutrition in Adults with Head and Neck Cancer: The American Society for Parenteral and Enteral Nutrition”. JPEN. 2026;50(3):274–338. DOI: 10.1002/jpen.70067. Diretriz ASPEN baseada em revisão sistemática e consenso Delphi modificado.</p>",
@@ -283,13 +263,11 @@
     },
     {
       "id": 11,
-      "area": "aging",
-      "area_label": "Envelhecimento",
+      "area": "oncology",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "SBNO · oncologia · consenso 2021",
       "title_html": "I Consenso Brasileiro de Nutrição Oncológica",
       "evidence": "SBNO oncologia câncer consenso brasileiro nutrição oncológica adulto idoso 2021",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Em oncologia, selecionar a referência energética e proteica pelo cenário (tratamento, desnutrição, obesidade, estresse metabólico ou fase crítica) e pelo tipo de peso indicado no quadro. Avaliar risco de realimentação e fase clínica. Manter separada a recomendação narrativa de cirurgia em UTI (15–20 kcal/kg/dia nos primeiros quatro dias, depois 25–30) das faixas gerais do Quadro 4; o consenso não apresenta GRADE explícito para essas faixas.",
       "recommendations_html": [
         "<p>Adultos e idosos em tratamento clínico, cirúrgico ou TCTH: o quadro apresenta energia média 25–30 kcal/kg/dia; desnutrição 30–35 kcal/kg de peso atual/dia; paciente crítico 15–25 kcal/kg de peso atual/dia; obesidade 20–25 kcal/kg de peso ideal ou 11–14 kcal/kg de peso atual/dia. Proteína: 1,2–1,5 g/kg/dia em estresse moderado com desnutrição; 1,5–2,0 em estresse elevado; pode chegar a 2,5 em fase crítica.</p>"
@@ -304,12 +282,10 @@
     {
       "id": 12,
       "area": "critical",
-      "area_label": "Paciente crítico",
+      "status": "Extração parcial",
       "tag_html": "ASPEN · paciente crítico adulto · atualização parcial · 2022",
       "title_html": "Terapia nutricional no adulto criticamente enfermo — perguntas atualizadas",
       "evidence": "ASPEN adulto crítico UTI paciente crítico energia proteína nutrição enteral parenteral PN EN suplemento 2022",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "considerar a faixa energética estudada para a primeira semana, individualizar proteína e não presumir que aporte maior melhora desfechos. Distinguir NP exclusiva de NP suplementar e respeitar a recomendação específica sobre início de NP suplementar; verificar o texto integral e recomendações de 2016 para tópicos não revistos em 2022.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Compher C et al. “Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition”. JPEN. 2022;46(1):12–41. DOI: 10.1002/jpen.2267. Diretriz clínica ASPEN com metodologia GRADE; publicada online em 2021 e no fascículo de 2022.</p>",
@@ -328,12 +304,10 @@
     {
       "id": 13,
       "area": "critical",
-      "area_label": "Paciente crítico",
+      "status": "Extração parcial",
       "tag_html": "SCCM / ASPEN · paciente crítico adulto · diretriz-base · 2016",
       "title_html": "Terapia nutricional no adulto criticamente enfermo — diretriz conjunta",
       "evidence": "SCCM ASPEN adulto crítico diretriz histórica UTI nutrição terapia enteral parenteral 2016 risco nutricional",
-      "status_label": "Pendente de conferência",
-      "status_class": "pending",
       "summary": "usar como referência ampla de avaliação e cuidado nutricional em UTI, conferindo cada recomendação no artigo integral e distinguindo os tópicos atualizados em 2022 dos que permanecem apenas no documento de 2016.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> McClave SA et al. “Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)”. JPEN. 2016;40(2):159–211. DOI: 10.1177/0148607115621863. Publicação paralela em Critical Care Medicine (2016;44:390–438; DOI 10.1097/CCM.0000000000001525).</p>",
@@ -351,12 +325,10 @@
     {
       "id": 14,
       "area": "critical",
-      "area_label": "Paciente crítico",
+      "status": "Pendente de conferência",
       "tag_html": "BRASPEN · doença grave · conferência pendente",
       "title_html": "Documento BRASPEN para pacientes graves",
       "evidence": "BRASPEN doença grave UTI paciente crítico pendente conferência",
-      "status_label": "Pendente de conferência",
-      "status_class": "pending",
       "summary": "",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Ressalva:</strong> não combinar recomendações de sociedades diferentes nem extrapolar recomendações de terapia intensiva para pacientes não críticos. Consultar o documento original e o protocolo institucional.</p>"
@@ -369,12 +341,10 @@
     {
       "id": 15,
       "area": "critical",
-      "area_label": "Paciente crítico",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · terapia intensiva · guia prático com revisão parcial · 2023",
       "title_html": "Nutrição clínica na unidade de terapia intensiva",
       "evidence": "ESPEN terapia intensiva UTI paciente crítico adulto nutrição enteral parenteral alimentação 48 horas 2023",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Singer P, Blaser AR, Berger MM, et al. “ESPEN practical and partially revised guideline: Clinical nutrition in the intensive care unit”. <em>Clinical Nutrition</em>. 2023;42:1671–1689. DOI: <a href=\"https://doi.org/10.1016/j.clnu.2023.07.011\" rel=\"noopener noreferrer\" target=\"_blank\">10.1016/j.clnu.2023.07.011</a>.</p>",
@@ -390,12 +360,10 @@
     {
       "id": 16,
       "area": "hepatic",
-      "area_label": "Doença hepática",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN / UEG · obesidade e doenças gastrointestinais/hepáticas · guia prático · 2023",
       "title_html": "Cuidado da obesidade em pacientes com doenças gastrointestinais e hepáticas",
       "evidence": "ESPEN UEG obesidade doença gastrointestinal hepática doença inflamatória intestinal intestino irritável celíaca refluxo pancreatite fígado 2023",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Bischoff SC, Ockenga J, Eshraghian A, et al. “Practical guideline on obesity care in patients with gastrointestinal and liver diseases — Joint ESPEN/UEG guideline”. <em>Clinical Nutrition</em>. 2023;42:987–1024. DOI: <a href=\"https://doi.org/10.1016/j.clnu.2023.03.021\" rel=\"noopener noreferrer\" target=\"_blank\">10.1016/j.clnu.2023.03.021</a>.</p>",
@@ -411,12 +379,10 @@
     {
       "id": 17,
       "area": "other",
-      "area_label": "Outras áreas clínicas",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · doença inflamatória intestinal · diretriz científica · 2023",
       "title_html": "Nutrição clínica na doença inflamatória intestinal",
       "evidence": "ESPEN doença inflamatória intestinal DII Crohn colite ulcerativa nutrição enteral parenteral energia proteína pediatria adulto 2023",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Bischoff SC, Bager P, Escher J, et al. “ESPEN guideline on Clinical Nutrition in inflammatory bowel disease”. <em>Clinical Nutrition</em>. 2023;42:352–379. DOI: <a href=\"https://doi.org/10.1016/j.clnu.2022.12.004\" rel=\"noopener noreferrer\" target=\"_blank\">10.1016/j.clnu.2022.12.004</a>.</p>",
@@ -431,13 +397,11 @@
     },
     {
       "id": 18,
-      "area": "guidance",
-      "area_label": "Diagnóstico e suporte gerais",
+      "area": "aging",
+      "status": "Extração parcial",
       "tag_html": "ESPEN · geriatria · guia prático · 2022",
       "title_html": "Nutrição clínica e hidratação em geriatria",
       "evidence": "ESPEN geriatria idosos envelhecimento hidratação desnutrição triagem proteína energia suplemento oral enteral parenteral 2022",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Volkert D, Beck AM, Cederholm T, et al. “ESPEN practical guideline: Clinical nutrition and hydration in geriatrics”. <em>Clinical Nutrition</em>. 2022;41:958–989. DOI: <a href=\"https://doi.org/10.1016/j.clnu.2022.01.024\" rel=\"noopener noreferrer\" target=\"_blank\">10.1016/j.clnu.2022.01.024</a>. Guia prático baseado na diretriz científica ESPEN de geriatria.</p>",
@@ -452,13 +416,11 @@
     },
     {
       "id": 19,
-      "area": "other",
-      "area_label": "Outras áreas clínicas",
+      "area": "guidance",
+      "status": "Extração parcial",
       "tag_html": "ASPEN · consenso sobre nutrição parenteral · 2017",
       "title_html": "Quando a nutrição parenteral é apropriada?",
       "evidence": "ASPEN nutrição parenteral NP PN indicações elegibilidade adultos pediatria neonatologia consenso 2017",
-      "status_label": "Extração parcial",
-      "status_class": "partial",
       "summary": "Tratar a NP como decisão de adequação da via de suporte, não como consequência automática de um diagnóstico. Avaliar primeiro a possibilidade de alimentação oral/enteral suficiente; considerar o consenso, população e riscos da terapia, sem transformar esta síntese em algoritmo de indicação.",
       "recommendations_html": [
         "<p><strong>Escopo:</strong> adequação do uso de nutrição parenteral (NP) em adultos, crianças e neonatos ao longo do contínuo assistencial. O documento aborda elegibilidade, decisão de iniciar/gerenciar NP, qualidade e monitoramento; não é uma tabela de metas nutricionais.</p>",
@@ -475,12 +437,10 @@
     {
       "id": 20,
       "area": "renal",
-      "area_label": "Doença renal",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "BRASPEN · doença renal · 2021",
       "title_html": "Terapia nutricional no paciente com doença renal",
       "evidence": "BRASPEN doença renal diretriz renal injúria renal aguda IRA doença renal crônica DRC diálise hemodiálise peritoneal TRR transplante energia proteína",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Escolher o trecho da diretriz conforme o cenário renal e a modalidade de TRR; interpretar juntos energia, proteína, estado catabólico e tipo de peso. Em especial, não transportar metas de IRA hipercatabólica para DRC estável, nem converter esta síntese em alvo automático antes da validação clínica.",
       "recommendations_html": [
         "<p><strong>Triagem e avaliação:</strong> a diretriz informa que não há instrumento de triagem específico para doença renal aguda/crônica e indica o MST para rastreio de risco; para diagnóstico de desnutrição, recomenda ASG tradicional. Não há indicador isolado: perda involuntária de peso, IMC baixo, ingestão insuficiente e redução de força/função muscular devem ser considerados em conjunto.</p>",
@@ -499,12 +459,10 @@
     {
       "id": 21,
       "area": "renal",
-      "area_label": "Doença renal",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "Jornal Brasileiro de Nefrologia · comentário científico · 2025",
       "title_html": "Controvérsia sobre dietas hipoproteicas na DRC",
       "evidence": "BRASPEN JBN doença renal crônica DRC dieta hipoproteica restrição proteica comentário controvérsia nutrição renal",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "O artigo sustenta a possibilidade de dietas hipoproteicas individualizadas e monitoradas na DRC não dialítica, mas é uma carta científica, não uma diretriz. Registrar a divergência entre autores, conferir as fontes primárias citadas e evitar tratar a defesa dos autores como consenso normativo.",
       "recommendations_html": [
         "<p><strong>O que o texto defende:</strong> os autores argumentam que dietas hipoproteicas planejadas e acompanhadas por nutricionista podem manter papel no manejo conservador da DRC, citando possíveis efeitos sobre progressão, ureia, fosfato e toxinas urêmicas, desde que haja ingestão energética adequada e monitoramento nutricional.</p>",
@@ -519,12 +477,10 @@
     {
       "id": 22,
       "area": "hepatic",
-      "area_label": "Doença hepática",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "EASL · nutrição na doença hepática crônica · 2018/2019",
       "title_html": "Nutrição na cirrose: avaliação e metas nutricionais",
       "evidence": "EASL doença hepática cirrose nutrição energia proteína ascite edema encefalopatia hepática AASLD sarcopenia fragilidade peso seco sódio",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Em cirrose, rastrear risco de desnutrição e sarcopenia, corrigir a interpretação do peso diante de ascite/edema e individualizar energia e proteína. Evitar jejum prolongado na descompensação e não reduzir proteína de rotina por encefalopatia.",
       "recommendations_html": [
         "<p><strong>População e avaliação:</strong> adultos com cirrose/doença hepática crônica. Realizar triagem nutricional rápida em pacientes com doença avançada, em especial cirrose descompensada; quem estiver em risco deve receber avaliação detalhada. Incluir avaliação de sarcopenia e ingestão alimentar.</p>",
@@ -541,13 +497,11 @@
     },
     {
       "id": 23,
-      "area": "guidance",
-      "area_label": "Diagnóstico e suporte gerais",
+      "area": "hepatic",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "AASLD · desnutrição, fragilidade e sarcopenia · 2021",
       "title_html": "Manejo nutricional e muscular na cirrose",
       "evidence": "AASLD doença hepática cirrose ascite desnutrição fragilidade sarcopenia proteína peso ideal calorimetria",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Avaliar e reavaliar desnutrição, fragilidade e sarcopenia em intervalos ajustados à compensação clínica; individualizar energia, priorizar adequação proteica e tratar o peso ideal conforme a orientação AASLD. Restrições de sódio e energia não devem inviabilizar a ingestão nem agravar perda muscular.",
       "recommendations_html": [
         "<p><strong>Triagem e acompanhamento:</strong> avaliar sistematicamente desnutrição, fragilidade e sarcopenia na cirrose. Reavaliar ao menos anualmente na doença bem compensada e a cada 8–12 semanas na descompensação e/ou durante manejo ativo; o documento declara que intervalos definitivos não foram estabelecidos.</p>",
@@ -564,13 +518,11 @@
     },
     {
       "id": 24,
-      "area": "renal",
-      "area_label": "Doença renal",
+      "area": "hepatic",
+      "status": "Extração parcial",
       "tag_html": "AASLD · ascite e complicações · 2021",
       "title_html": "Manejo da ascite na cirrose: considerações nutricionais",
       "evidence": "AASLD ascite cirrose sódio retenção hídrica ascite espontânea peritonite síndrome hepatorrenal",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Se a equipe indicar restrição de sódio na ascite, mantê-la moderada e acompanhar se a palatabilidade e a ingestão nutricional continuam adequadas. Não aplicar restrição hídrica de rotina sem hiponatremia nem transformar esta orientação hepatológica em meta nutricional completa.",
       "recommendations_html": [
         "<p><strong>Escopo:</strong> orientação para diagnóstico, avaliação e manejo da ascite e síndrome hepatorrenal em doença hepática crônica; conteúdo não é uma diretriz de terapia nutricional geral.</p>",
@@ -588,12 +540,10 @@
     {
       "id": 25,
       "area": "hepatic",
-      "area_label": "Doença hepática",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "AASLD / EASL · encefalopatia hepática · 2014",
       "title_html": "Encefalopatia hepática na doença hepática crônica",
       "evidence": "AASLD EASL encefalopatia hepática crônica proteína energia peso ideal BCAA jejum 2014",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Na encefalopatia, preservar energia e proteína suficientes e evitar jejum prolongado. O documento de 2014 fornece faixas e lanche noturno, mas é uma referência temporalmente anterior; confrontar com orientações mais recentes sem fundir documentos ou seus métodos de peso.",
       "recommendations_html": [
         "<p><strong>População:</strong> pessoas com encefalopatia hepática associada à doença hepática crônica. A diretriz enfatiza que desnutrição e perda de massa muscular são comuns; evitar restrição proteica crônica.</p>",
@@ -610,12 +560,10 @@
     {
       "id": 26,
       "area": "hepatic",
-      "area_label": "Doença hepática",
+      "status": "Pendente de conferência",
       "tag_html": "EASL–EASD–EASO · MASLD · 2024",
       "title_html": "Doença hepática esteatótica associada à disfunção metabólica",
       "evidence": "EASL EASD EASO MASLD fígado metabólica 2024",
-      "status_label": "Pendente de conferência",
-      "status_class": "pending",
       "summary": "O documento está catalogado, mas suas metas nutricionais não foram extraídas nesta consolidação. Consultar o texto integral e confirmar população, intervenção e desfechos antes de aplicar recomendações a uma pessoa ou ferramenta.",
       "recommendations_html": [
         "<p class=\"desc\">Diretriz catalogada sobre definição, prevenção, diagnóstico e tratamento (2024). Metas nutricionais não foram extraídas nesta consolidação; consultar o texto integral antes de associar qualquer recomendação a uma ferramenta.</p>"
@@ -626,12 +574,10 @@
     {
       "id": 27,
       "area": "cardiovascular",
-      "area_label": "Saúde cardiovascular",
+      "status": "Pendente de conferência",
       "tag_html": "SBC / SOCESP · cardiovascular",
       "title_html": "Diretrizes cardiovasculares e materiais de nutrição",
       "evidence": "SBC SOCESP cardiovascular cardiologia nutrição diretrizes",
-      "status_label": "Pendente de conferência",
-      "status_class": "pending",
       "summary": "Não há, por enquanto, recomendações nutricionais específicas validadas nesta síntese. Para orientar a prática, identificar primeiro a diretriz SBC pertinente e sua versão; tratar os fascículos SOCESP como material educativo complementar, rastreando a fonte normativa original e mantendo cada documento separado.",
       "recommendations_html": [
         "<p><a href=\"https://www.portal.cardiol.br/diretrizes\" rel=\"noopener noreferrer\" target=\"_blank\">Catálogo oficial da SBC</a> · <a href=\"https://socesp.org.br/departamentos/nutricao/diretrizes-em-nutricao/\" rel=\"noopener noreferrer\" target=\"_blank\">Materiais de nutrição da SOCESP</a></p>"
@@ -645,13 +591,11 @@
     },
     {
       "id": 28,
-      "area": "aging",
-      "area_label": "Envelhecimento",
+      "area": "guidance",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "BRASPEN · posicionamento sobre dieta oral hospitalar · 2022",
       "title_html": "Dieta oral no ambiente hospitalar: posicionamento da BRASPEN",
       "evidence": "BRASPEN dieta oral hospitalar DOH consistência mealtime aceitação ingestão refeições suplementos SNO terapia enteral TNE parenteral TNP gastronomia hospitalar restrições adultos idosos",
-      "status_label": "Pendente de conferência",
-      "status_class": "pending",
       "summary": "",
       "recommendations_html": [
         "<p class=\"desc\"><strong>Fonte primária:</strong> Dock-Nascimento DB et al. “Dieta oral no ambiente hospitalar: posicionamento da BRASPEN”. <em>BRASPEN Journal</em>. 2022;37(3):207–227. DOI: <a href=\"https://doi.org/10.37111/braspenj.2022.BRASPEN_dietaoral\" rel=\"noopener noreferrer\" target=\"_blank\">10.37111/braspenj.2022.BRASPEN_dietaoral</a>. Documento original integral enviado pelo usuário e conferido.</p>",
@@ -669,12 +613,10 @@
     {
       "id": 29,
       "area": "polymorbid",
-      "area_label": "Polimorbidade",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · pacientes clínicos polimórbidos · guia prático · 2024",
       "title_html": "Suporte nutricional em pacientes clínicos polimórbidos",
       "evidence": "ESPEN polimorbidade multimorbidity pacientes clínicos medical inpatients multimorbidity adultos internados",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Usar como referência transversal para organizar avaliação e suporte em pacientes clínicos polimórbidos, sem presumir uma meta única nem substituir as diretrizes específicas por doença.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Adultos hospitalizados com multimorbidade; aborda identificação de risco, avaliação e suporte nutricional em contexto clínico complexo.</p>",
@@ -690,12 +632,10 @@
     {
       "id": 30,
       "area": "surgery",
-      "area_label": "Cirurgia e perioperatório",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · cirurgia · guia prático · 2021",
       "title_html": "Nutrição clínica em cirurgia",
       "evidence": "ESPEN cirurgia perioperatório ERAS recuperação cirúrgica pós-operatório pré-operatório",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Considerar esta ficha para o contexto cirúrgico e ERAS, distinguindo-a das diretrizes oncológicas e de terapia intensiva. Não converter recomendações em protocolo automático.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Adultos no cuidado perioperatório e em cirurgia de grande porte; integra aspectos nutricionais do ERAS, risco nutricional e complicações.</p>",
@@ -711,12 +651,10 @@
     {
       "id": 31,
       "area": "micronutrients",
-      "area_label": "Micronutrientes",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · micronutrientes · versão prática resumida · 2024",
       "title_html": "Micronutrientes na nutrição clínica",
       "evidence": "ESPEN micronutrientes micronutrients vitaminas minerais oligoelementos enteral parenteral deficiência toxicidade",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Registro complementar prático, não substitui a diretriz científica integral nem fundamenta suplementação indiscriminada ou doses automáticas.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Adultos em risco de deficiência ou recebendo terapia nutricional; abrange vitaminas e elementos-traço, avaliação, provisão e monitoramento.</p>",
@@ -731,13 +669,11 @@
     },
     {
       "id": 32,
-      "area": "surgery",
-      "area_label": "Cirurgia e perioperatório",
+      "area": "oncology",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · oncologia · guia prático · 2021",
       "title_html": "Nutrição clínica em câncer",
       "evidence": "ESPEN oncologia câncer cancer cachexia tumores radioterapia quimioterapia cirurgia transplante células hematopoiéticas",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Usar como referência oncológica ampla e manter a ficha ASPEN cabeça e pescoço como documento específico separado. Metas e decisões de suporte dependem do contexto e da recomendação original.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Adultos com câncer ao longo do tratamento, incluindo caquexia, anorexia, cirurgia, radioterapia, quimioterapia e transplante de células-tronco hematopoiéticas.</p>",
@@ -753,12 +689,10 @@
     {
       "id": 33,
       "area": "intestinal",
-      "area_label": "Falência intestinal",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · falência intestinal crônica · prática 2021 / atualização científica 2023",
       "title_html": "Nutrição clínica na falência intestinal crônica em adultos",
       "evidence": "ESPEN falência intestinal crônica chronic intestinal failure intestino curto nutrição parenteral transplante intestinal fístula",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Consultar prioritariamente a atualização científica de 2023 para a versão mais recente; usar o guia prático 2021 como apoio de consulta. Não substituir avaliação de equipe especializada.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Adultos com falência intestinal crônica, sobretudo por doença benigna; a versão científica 2023 acrescenta recomendações sobre centros especializados, fístulas enterocutâneas, gestação e transição pediátrico-adulto.</p>",
@@ -774,12 +708,10 @@
     {
       "id": 34,
       "area": "homecare",
-      "area_label": "Nutrição domiciliar",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · nutrição enteral domiciliar · guia prático · 2022",
       "title_html": "Nutrição enteral domiciliar",
       "evidence": "ESPEN nutrição enteral domiciliar home enteral nutrition HEN sonda cuidadores acompanhamento monitoramento fórmulas",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Complementa, sem substituir, as diretrizes de indicação clínica de terapia enteral e a avaliação individual da transição hospital–domicílio.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Pessoas que necessitam de nutrição enteral no domicílio e profissionais/equipe de suporte; inclui indicações, contraindicações, implementação e monitoramento.</p>",
@@ -795,12 +727,10 @@
     {
       "id": 35,
       "area": "homecare",
-      "area_label": "Nutrição domiciliar",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ESPEN · nutrição parenteral domiciliar · guia prático · 2023",
       "title_html": "Nutrição parenteral domiciliar",
       "evidence": "ESPEN nutrição parenteral domiciliar home parenteral nutrition HPN cateter acesso venoso infecção bomba monitoramento",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Documento de continuidade do cuidado, distinto da NP hospitalar e da diretriz sobre adequação geral da NP. Não automatizar indicação, acesso ou doses.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Pessoas que necessitam de nutrição parenteral domiciliar, em especial falência intestinal crônica; destinado à equipe multiprofissional, provedores e cuidadores.</p>",
@@ -816,12 +746,10 @@
     {
       "id": 36,
       "area": "guidance",
-      "area_label": "Diagnóstico e suporte gerais",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "GLIM · consenso diagnóstico · atualização de cinco anos · 2025",
       "title_html": "Critérios GLIM para diagnóstico de desnutrição — atualização 2025",
       "evidence": "GLIM consenso diagnóstico desnutrição malnutrition 5-year update critérios fenotípicos etiológicos perda peso IMC massa muscular",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Complementa a ficha/fluxo GLIM já presente em Avaliação nutricional. Registrar esta atualização como documento de consenso separado; a ferramenta deve seguir versão validada e avaliação profissional.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Pessoas sob avaliação diagnóstica de desnutrição; a publicação reavalia o modelo GLIM à luz de evidências e experiência dos cinco anos anteriores.</p>",
@@ -837,12 +765,10 @@
     {
       "id": 37,
       "area": "refeeding",
-      "area_label": "Síndrome de realimentação",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "ASPEN · síndrome de realimentação · consenso · 2020",
       "title_html": "Recomendações de consenso ASPEN para síndrome de realimentação",
       "evidence": "ASPEN realimentação refeeding syndrome hipofosfatemia fósforo potássio magnésio risco prevenção monitoramento consenso",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Catalogar como consenso ASPEN e material de segurança; sem criar regra de risco, alerta laboratorial, velocidade de progressão ou prescrição automática.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Pacientes adultos e pediátricos hospitalizados sob risco de síndrome de realimentação; neonatos não são foco das recomendações específicas.</p>",
@@ -858,12 +784,10 @@
     {
       "id": 38,
       "area": "neurology",
-      "area_label": "Neurologia",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "BRASPEN · doenças neurodegenerativas · diretriz · 2022",
       "title_html": "Terapia nutricional em doenças neurodegenerativas",
       "evidence": "BRASPEN neurologia neurodegenerativas ELA Parkinson esclerose múltipla disfagia nutrição enteral",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Adicionar como diretriz específica de neurologia. Metas ou indicação de sonda requerem leitura integral, avaliação da deglutição e decisão da equipe.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Pessoas com doenças neurodegenerativas, incluindo esclerose lateral amiotrófica, doença de Parkinson e esclerose múltipla; trata questões de ingestão, disfagia e suporte nutricional.</p>",
@@ -879,12 +803,10 @@
     {
       "id": 39,
       "area": "nursing",
-      "area_label": "Enfermagem",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "BRASPEN · enfermagem em terapia nutricional · diretriz · 2021",
       "title_html": "Enfermagem em terapia nutricional oral, enteral e parenteral",
       "evidence": "BRASPEN enfermagem terapia nutricional oral enteral parenteral cuidados administração segurança monitoramento processo",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Separar recomendações de processo de enfermagem das decisões de prescrição nutricional; não transformar o documento em regra clínica autônoma.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Profissionais de enfermagem envolvidos na terapia nutricional oral, enteral e parenteral; material voltado a procedimentos, cuidados e segurança assistencial.</p>",
@@ -900,12 +822,10 @@
     {
       "id": 40,
       "area": "guidance",
-      "area_label": "Diagnóstico e suporte gerais",
+      "status": "Síntese acadêmica · validar clinicamente",
       "tag_html": "NICE · CG32 · diretriz clínica · última atualização 2017",
       "title_html": "Suporte nutricional em adultos — NICE CG32",
       "evidence": "NICE CG32 suporte nutricional adultos oral enteral parenteral triagem desnutrição hospital domicílio casa de repouso",
-      "status_label": "Síntese acadêmica · validar clinicamente",
-      "status_class": "review",
       "summary": "Conservar a data visível em todo uso. Conferir diretrizes mais recentes e protocolo local antes de aplicar recomendações específicas.",
       "recommendations_html": [
         "<p class=\"desc\"><strong>População e escopo:</strong> Adultos desnutridos ou em risco em hospital, domicílio ou instituição de cuidado; destinada a profissionais de saúde envolvidos no atendimento.</p>",
