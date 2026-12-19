@@ -4,11 +4,11 @@
 
 Publicação clássica do GitHub Pages a partir da raiz (`/`) da branch `main`. O site é estático; não há etapa de build no deploy. O arquivo `.nojekyll` solicita que o Pages sirva os diretórios e arquivos diretamente. O workflow `.github/workflows/test.yml` roda `npm test` em pushes e pull requests para `main`.
 
-Endereço previsto para este repositório: <https://vnovaisc-sketch.github.io/http-vnovaisc-sketch.github.io-/>. O endereço só fica ativo após os arquivos do site serem sincronizados com o repositório e o Pages ser habilitado.
+Endereço previsto para este repositório: <https://vnovaisc-sketch.github.io/NutriNexo/>. O endereço só fica ativo após os arquivos do site serem sincronizados com o repositório e o Pages ser habilitado.
 
 ## Ativação do Pages
 
-No repositório `vnovaisc-sketch/http-vnovaisc-sketch.github.io-`:
+No repositório `vnovaisc-sketch/NutriNexo`:
 
 1. Abra **Settings → Pages**.
 2. Em **Build and deployment**, escolha **Deploy from a branch**.

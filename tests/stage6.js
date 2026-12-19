@@ -24,6 +24,13 @@ async function run() {
           assert.equal(count, 40, 'a biblioteca deve disponibilizar todas as 40 fichas após abrir a seção');
         }
         await page.evaluate(() => document.fonts.ready);
+        await page.evaluate(async () => {
+          await Promise.all(
+            document.getAnimations().map(animation =>
+              animation.finished.catch(() => {})
+            )
+          );
+        });
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
         if (width === 375) assert.equal(overflow, false, `${route}: a página não deve gerar rolagem horizontal`);
         const result = await new AxePuppeteer(page).withTags(axeTags).analyze();

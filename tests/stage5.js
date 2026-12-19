@@ -4,7 +4,7 @@ const path = require('node:path');
 const puppeteer = require('puppeteer');
 const { startServer, openApp } = require('./server.js');
 
-const SITE = 'https://vnovaisc-sketch.github.io/http-vnovaisc-sketch.github.io-/';
+const SITE = 'https://vnovaisc-sketch.github.io/NutriNexo/';
 const routes = ['inicio','calculadoras','triagens','antropometrica','nutricional','exames','protocolos'];
 
 async function run() {
@@ -93,7 +93,7 @@ async function run() {
     await page.setOfflineMode(false);
     await page.close();
 
-    const mount='/http-vnovaisc-sketch.github.io-/';
+    const mount='/NutriNexo/';
     const mounted=await startServer(root,mount);
     const subPage=await browser.newPage();
     try {

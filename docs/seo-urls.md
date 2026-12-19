@@ -2,7 +2,7 @@
 
 **Planejamento apenas.** Estas páginas individuais não fazem parte desta etapa e ainda não foram criadas. A proposta é manter cada ficha como uma página estática independente em `diretrizes/<slug>/`, com título, resumo, população, versão, limitações e fonte original visíveis; a ficha da biblioteca atual continuaria como índice.
 
-A base prevista do projeto é `https://vnovaisc-sketch.github.io/http-vnovaisc-sketch.github.io-/`. As rotas abaixo são caminhos relativos à raiz do projeto, de modo que permanecem dentro da subpasta do GitHub Pages.
+A base prevista do projeto é `https://vnovaisc-sketch.github.io/NutriNexo/`. As rotas abaixo são caminhos relativos à raiz do projeto, de modo que permanecem dentro da subpasta do GitHub Pages.
 
 | # | Título atual da ficha | URL proposta |
 |---:|---|---|

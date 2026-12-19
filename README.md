@@ -53,7 +53,7 @@ Manrope e DM Sans são fornecidas localmente em WOFF2 para evitar carregamento d
 
 ## GitHub Pages, PWA e SEO
 
-A conta conectada mostrou como único repositório público `vnovaisc-sketch/http-vnovaisc-sketch.github.io-`. Com base nesse nome, o endereço previsto do projeto é `https://vnovaisc-sketch.github.io/http-vnovaisc-sketch.github.io-/`. A consulta ao GitHub ainda não encontrou GitHub Pages habilitado para esse repositório, portanto esse endereço é uma previsão, não um site ativo verificado.
+A conta conectada usa o repositório público `vnovaisc-sketch/NutriNexo`. O endereço público previsto do projeto é `https://vnovaisc-sketch.github.io/NutriNexo/`. A consulta ao GitHub ainda não encontrou GitHub Pages habilitado para esse repositório, portanto esse endereço é uma previsão, não um site ativo verificado.
 
 Os links, scripts, folhas de estilo, fontes, ícones, início e escopo do manifest e registro do service worker usam caminhos relativos, para funcionar na subpasta do repositório. O manifest solicita o modo instalável; o service worker pré-carrega somente arquivos estáticos do aplicativo e mantém o nome do cache versionado (`nutrinexo-static-v1.0.0`). Ao alterar essa lista, aumente a versão do cache para substituir os arquivos offline antigos. O service worker não guarda campos, resultados, laudos ou conteúdo digitado.
 
