@@ -51,9 +51,17 @@ As fichas e suas áreas explícitas são publicadas em `data/evidencias.json`. A
 
 Manrope e DM Sans são fornecidas localmente em WOFF2 para evitar carregamento de fontes de terceiros. Ambas são distribuídas sob a licença SIL Open Font License 1.1; os arquivos incluídos são subconjuntos latinos variáveis, com fallbacks definidos no CSS.
 
-## Publicação
+## GitHub Pages, PWA e SEO
 
-O site foi preparado para hospedagem estática e caminhos relativos, inclusive em uma subpasta de projeto. **Esta etapa não publica nem implanta o site.** O fluxo de publicação no GitHub Pages, domínio, sitemap, manifest e service worker pertence às etapas posteriores e depende das confirmações solicitadas antes de publicação.
+A conta conectada mostrou como único repositório público `vnovaisc-sketch/http-vnovaisc-sketch.github.io-`. Com base nesse nome, o endereço previsto do projeto é `https://vnovaisc-sketch.github.io/http-vnovaisc-sketch.github.io-/`. A consulta ao GitHub ainda não encontrou GitHub Pages habilitado para esse repositório, portanto esse endereço é uma previsão, não um site ativo verificado.
+
+Os links, scripts, folhas de estilo, fontes, ícones, início e escopo do manifest e registro do service worker usam caminhos relativos, para funcionar na subpasta do repositório. O manifest solicita o modo instalável; o service worker pré-carrega somente arquivos estáticos do aplicativo e mantém o nome do cache versionado (`nutrinexo-static-v1.0.0`). Ao alterar essa lista, aumente a versão do cache para substituir os arquivos offline antigos. O service worker não guarda campos, resultados, laudos ou conteúdo digitado.
+
+A descrição da seção ativa é atualizada no navegador junto com o hash e o título. As seções continuam sendo uma única página com fragmentos (`#...`); esses fragmentos não formam páginas de busca independentes. As páginas individuais das 40 fichas estão apenas planejadas em [`docs/seo-urls.md`](docs/seo-urls.md), sem implementação nesta etapa.
+
+O canonical, os metadados Open Graph/Twitter e as entradas de `sitemap.xml` usam URLs absolutas, pois buscadores e redes sociais precisam saber o endereço público final; os caminhos locais do site permanecem relativos. `robots.txt` aponta para o sitemap. Se o usuário ou o nome do repositório mudar, atualize todas essas URLs antes da publicação.
+
+Esta etapa somente prepara os recursos; **não envia alterações ao GitHub, não habilita Pages e não publica em produção**. A escolha do fluxo de deploy e as instruções de proteção de branch pertencem à Etapa 7, ainda pendente de confirmação explícita antes da publicação.
 
 ## Escopo clínico
 

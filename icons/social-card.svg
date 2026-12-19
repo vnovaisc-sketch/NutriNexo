@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f8f5"/>
+  <rect x="0" y="0" width="1200" height="630" fill="#1f705c"/>
+  <circle cx="980" cy="115" r="310" fill="#ffffff" opacity=".06"/>
+  <circle cx="1090" cy="560" r="230" fill="#d8edaa" opacity=".12"/>
+  <rect x="92" y="120" width="126" height="126" rx="34" fill="#ffffff" opacity=".14"/>
+  <path d="M126 213V153h14l38 43v-43h14v60h-13l-39-44v44z" fill="#ffffff"/>
+  <circle cx="193" cy="145" r="10" fill="#d8edaa"/>
+  <text x="92" y="342" fill="#ffffff" font-family="Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-3">NutriNexo</text>
+  <text x="96" y="408" fill="#dcece3" font-family="Arial, sans-serif" font-size="31" font-weight="400">Apoio acadêmico à nutrição clínica</text>
+  <text x="96" y="515" fill="#d8edaa" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2">ADULTOS HOSPITALIZADOS · PROTÓTIPO ACADÊMICO</text>
+</svg>

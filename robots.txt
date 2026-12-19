@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vnovaisc-sketch.github.io/http-vnovaisc-sketch.github.io-/sitemap.xml

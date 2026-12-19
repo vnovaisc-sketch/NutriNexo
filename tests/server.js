@@ -5,13 +5,20 @@ const path = require('node:path');
 const contentTypes = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8',
-  '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png'
+  '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png',
+  '.webmanifest': 'application/manifest+json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8'
 };
 
-function startServer(root) {
+function startServer(root, mountPrefix = '') {
   const base = path.resolve(root);
+  const mountName = mountPrefix.split('/').filter(Boolean).join('/');
+  const mount = mountName ? `/${mountName}` : '';
   const server = http.createServer((request, response) => {
-    const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
+    const requestPath = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
+    if (mount && requestPath !== mount && requestPath !== `${mount}/` && !requestPath.startsWith(`${mount}/`)) {
+      response.writeHead(404); response.end('Not found'); return;
+    }
+    const pathname = mount ? requestPath.slice(mount.length) || '/' : requestPath;
     const requested = pathname === '/' ? '/index.html' : pathname;
     const target = path.resolve(base, `.${requested}`);
     if (target !== base && !target.startsWith(base + path.sep)) {

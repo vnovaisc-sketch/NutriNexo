@@ -38,7 +38,7 @@ async function run() {
   try {
     const page = await browser.newPage();
     const externalRequests = [];
-    page.on('request', request => { if (new URL(request.url()).origin !== baseURL) externalRequests.push(request.url()); });
+    page.on('request', request => { if (!/^(?:data|blob):/i.test(request.url()) && new URL(request.url()).origin !== baseURL) externalRequests.push(request.url()); });
     await page.evaluateOnNewDocument(() => {
       window.__cspViolations = [];
       document.addEventListener('securitypolicyviolation', event => window.__cspViolations.push(event.violatedDirective));
@@ -60,7 +60,7 @@ async function run() {
     assert.deepEqual(externalRequests, [], 'a página solicitou recursos externos');
     const privacy = await browser.newPage();
     const privacyExternal = [];
-    privacy.on('request', request => { if (new URL(request.url()).origin !== baseURL) privacyExternal.push(request.url()); });
+    privacy.on('request', request => { if (!/^(?:data|blob):/i.test(request.url()) && new URL(request.url()).origin !== baseURL) privacyExternal.push(request.url()); });
     await privacy.evaluateOnNewDocument(() => {
       window.__cspViolations = [];
       document.addEventListener('securitypolicyviolation', event => window.__cspViolations.push(event.violatedDirective));
