@@ -17,6 +17,7 @@ async function run() {
   const { server, baseURL } = await startServer(root);
   const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] });
   const page = await browser.newPage();
+  await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   page.on('pageerror', error => { throw error; });
   try {
     await openApp(page, baseURL);
@@ -61,12 +62,19 @@ async function run() {
     assert.equal(printed.body, true, 'estilo de impressão não foi ativado');
     assert.equal(printed.writes, false, 'document.write ainda está presente');
 
-    // Cartões de acesso usam links nativos e preservam a navegação interna.
-    const cards = await page.$$eval('.home-routes a[data-go]', els => els.map(a => ({ href: a.getAttribute('href'), target: a.dataset.go })));
-    assert(cards.length >= 4, 'cartões acessíveis de navegação ausentes');
-    assert(cards.every(card => card.href === `#${card.target}`), 'cartão sem destino navegável');
+    // O acesso rápido abre tópicos por cenário e também a calculadora de necessidades.
+    await page.click('.top-nav [data-page="inicio"]');
+    await page.waitForFunction(() => window.__NUTRINEXO_SCENARIOS_READY__ === true, { timeout: 10000 });
+    const cards = await page.$$eval('.home-routes .scenario-card[data-scenario]', els => els.map(button => button.dataset.scenario));
+    assert.deepEqual(cards, ['critical','hepatic','renal','oncology','older-adult','perioperative','diabetes','general']);
+    assert.equal(await page.$('.home-routes .needs-access') !== null, true, 'acesso à calculadora de necessidades ausente');
+    await page.click('.scenario-card[data-scenario="critical"]');
+    await page.waitForFunction(() => document.querySelector('#scenarioViewTitle')?.textContent === 'Crítico / UTI');
+    assert.equal(await page.$('.scenario-view [data-target="scenario-target-triagens-nrs-2002"]') !== null, true, 'atalho de ferramenta não localizado no tópico');
+    await page.click('.scenario-back');
+    await page.waitForFunction(() => document.querySelector('.scenario-view')?.hidden === true);
 
-    console.log('OK: fator hídrico opcional, busca de cartões div, impressão sem document.write e links de navegação.');
+    console.log('OK: fator hídrico opcional, busca de cartões div, impressão sem document.write e acesso por cenário.');
   } finally {
     await browser.close();
     await new Promise(resolveServer => server.close(resolveServer));

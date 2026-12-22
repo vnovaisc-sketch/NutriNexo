@@ -1,0 +1,15 @@
+.page [hidden]{display:none!important}
+.home-routes .needs-access{grid-column:1/-1;display:flex;align-items:center;gap:14px;min-height:82px;text-align:left}
+.home-routes .needs-access h3{margin:0;white-space:nowrap}
+.home-routes .needs-access p{margin:0;min-height:0}
+.home-routes .needs-access .card-link{margin:0 0 0 auto;white-space:nowrap}
+.scenario-view{margin:8px 0 26px}
+.scenario-view>h2{font:700 23px Manrope,"DM Sans",Arial,sans-serif;letter-spacing:-.4px;margin:12px 0 18px}
+.scenario-tools{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:18px}
+.scenario-tools .tool-card{min-height:84px}
+.scenario-topics{display:grid;gap:14px}
+.scenario-topic>.evidence-area-title{font-size:12px;margin:18px 0 9px}
+.scenario-topic>.evidence-card{margin-top:9px}
+.scenario-pending{font-size:11px;font-weight:700;color:#654817;margin:8px 0 2px}
+.scenario-back{margin-top:18px}
+@media(max-width:600px){.home-routes .needs-access{display:grid;grid-template-columns:38px minmax(0,1fr);gap:7px 11px}.home-routes .needs-access .tool-icon{grid-row:1 / span 3}.home-routes .needs-access h3{white-space:normal}.home-routes .needs-access .card-link{grid-column:2;margin:0}.scenario-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.scenario-view>h2{font-size:20px}}
