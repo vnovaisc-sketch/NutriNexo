@@ -16,7 +16,7 @@ async function run() {
     assert.doesNotMatch(html, /\sstyle\s*=/i, `${file}: estilo embutido`);
   }
   const jsFiles = fs.readdirSync(path.join(root, 'js')).filter(name => name.endsWith('.js'));
-  assert.deepEqual(new Set(jsFiles), new Set(['acido-base.js','app.js','biblioteca.js','busca.js','calculadoras.js','comuns.js','exames.js','roteador.js','triagens.js']));
+  assert.deepEqual(new Set(jsFiles), new Set(['acido-base.js','app.js','biblioteca.js','busca.js','calculadoras.js','cenarios.js','comuns.js','exames.js','roteador.js','triagens.js']));
   for (const name of jsFiles) {
     const code = fs.readFileSync(path.join(root, 'js', name), 'utf8');
     assert.doesNotMatch(code, /\beval\s*\(|new Function\s*\(/, `${name}: execução dinâmica proibida`);

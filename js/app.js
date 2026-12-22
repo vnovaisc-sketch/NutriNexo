@@ -6,10 +6,12 @@ import {initCalculadoras} from './calculadoras.js';
 import {initExames} from './exames.js';
 import {initTriagens} from './triagens.js';
 import {initAcidoBase} from './acido-base.js';
+import {initScenarios} from './cenarios.js';
 
 const common=createCommon();
 const router=initRouter();
 initBiblioteca();
+initScenarios(router);
 initCalculadoras(common);
 initExames(common);
 initTriagens(common);
